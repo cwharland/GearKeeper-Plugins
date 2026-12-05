@@ -1,0 +1,58 @@
+# GearKeeper 0.0.1.33
+
+- Add a shared armor matrix to **Level 100 sets**. Compare owned armor and accessories by gear family and slot, edit item-level targets, and open a cell to see per-job pieces and locations.
+
+- Show weapon upgrade currencies in Have and Need columns with colored labels for shortfalls and covered costs.
+
+- Click a weapon upgrade to see its vendor steps, balances, and missing materials in a popup. The per-job weapon table shows a short status for each option.
+
+- Compare i780 weapon costs in a table and read the shared exchange steps once. Switch between crafted and Mnemonics routes without expanding each job.
+
+- Prioritize the main role’s i790 weapon, reserve its Mnemonics and weapon token, and compare crafted and Mnemonics options for i780 weapon gaps.
+
+- See owned HQ Courtly Lover weapon upgrades in **Level 100 sets**. GearKeeper shows the i780 result, Eirene’s exchange costs, and how much Mathematics you still need after counting Treno Rain in your inventory.
+
+- Show weapons alongside shared armor in **Level 100 sets**. Choose your main role from a picker that lists its jobs. The main role’s weapon goal is complete once one unlocked job has an i790 weapon and the rest meet i780. Paladin shields target i780.
+
+- Wait for the Glamour Dresser to finish refreshing before retrieving another piece. Stop automatic retrieval and show the reason in GearKeeper if the game rejects a restore.
+
+- Limit automatic retrieval to the current item-level gate and pick the fewest stored pieces that clear it. Future gates stay in Overview, and partial upgrades remain manual.
+
+- Keep Overview compact by moving earlier-duty retrievals into each job’s expandable details.
+
+- Retrieve planned gear from **Storage → Glamour Dresser**, including individual outfit pieces. Use **Retrieve next** or enable automatic retrieval while the dresser is open.
+
+- Build and publish the Dalamud feed automatically after merges to `main`.
+
+- Include Glamour Dresser gear in dungeon projections, level-100 sets, and optional storage replacements. Show where each stored piece needs to be restored from.
+
+- Highlight upgrade targets in a blocked dungeon’s gearset and show the projected item level after those upgrades.
+
+- Score level-scaling gear such as Halone’s Earring at the checkpoint’s effective item level and display that value in loadout details.
+
+- Group **Level 100 sets** by armor family. List shared armor and accessories once per family and show weapons and shields by job.
+
+- Open the projected dungeon gearset from each blocking point in Overview. See item levels, equip levels, locations, and empty slots.
+
+- Show locked and limited combat jobs in **Level 100 sets** with their status, and omit unnamed placeholder rows.
+
+- Build the best owned level-100 loadout for every available combat job. Browse the full roster under **Level 100 sets**. Prefer the Armoire for eligible pieces reserved for level 100 and use the focus list for dungeon planning.
+
+- Wait for the Glamour Dresser to refresh between deposits and report why a batch stops. Armoury Chest moves are blocked while the dresser is open.
+
+- Store eligible surplus from bags in the Glamour Dresser from **Surplus → Glamour**. The button shows the prism cost.
+
+- Show why each piece under **Surplus → Armoire** is blocked from automatic storage. Fully repaired gear above 100% condition can now qualify. Spiritbond shows a warning by default. Enable **Exclude items with spiritbond** to skip those pieces.
+
+- Use **Store from bags** to deposit eligible, unmodified surplus gear while the in-game Armoire storage window is open.
+- Browse Surplus under **Armoire**, **Glamour**, and **Other**. Use **Store from bags** directly from the Armoire group.
+
+- Give Storage horizontal views, readable gear tables, and one selected-item detail pane. Narrow windows use a location picker.
+
+- Storage now shows pending moves by location, with a separate list of verified surplus gear and an explicit Armoire retrieval queue.
+- Make Overview easier to scan and add spacing to the priority-job picker. Level 100 jobs are disabled.
+- Selecting or deselecting Scholar or Summoner does the same for the other job when both are available.
+- Choose priority jobs per character in **Overview → Edit priority jobs**. The picker lists combat jobs by role with their current levels.
+- Refresh the in-game UI with a dark blue palette, highlighted tabs, and a two-column job picker with aligned levels.
+- Overview shows each priority job’s first AutoDuty item-level or weapon blocker, including known Armoire gear and pieces to retrieve along the way.
+- Storage previews eligible Armoury gear for non-priority jobs. Duties without an item-level requirement no longer have an artificial per-slot floor.
